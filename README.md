@@ -59,7 +59,7 @@ Then ask: `/reel-video-effects add big text rising behind me` and give it your v
 All colours live in one file: `plugins/reel-video-effects/skills/reel-video-effects/template/src/brand.ts`. Change them to match your brand.
 
 ## License
-- This skill: no license chosen yet.
+- This skill: [MIT](LICENSE).
 - **Remotion** (the video engine this skill uses) is free for individuals and companies of up to 3 people; larger companies need a [Remotion company license](https://www.remotion.dev/license).
 
 ---
