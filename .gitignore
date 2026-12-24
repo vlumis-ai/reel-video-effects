@@ -1,0 +1,7 @@
+node_modules/
+out/
+**/template/public/*
+!**/template/public/.gitkeep
+*.mp4
+__pycache__/
+hand_landmarker.task

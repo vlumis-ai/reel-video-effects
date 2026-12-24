@@ -1,0 +1,13 @@
+{
+  "name": "reel-video-effects",
+  "owner": {
+    "name": "Vlumis"
+  },
+  "plugins": [
+    {
+      "name": "reel-video-effects",
+      "source": "./plugins/reel-video-effects",
+      "description": "24 pro motion effects for Instagram reels with Remotion, including 7 gesture effects. Persian text renders right-to-left."
+    }
+  ]
+}
